@@ -272,7 +272,7 @@
 
 
 
-<sub>[#academia](#academia) [#degree](#degree) [#graduate](#graduate) [#needsreview](#needsreview) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#degree](#degree) [#graduate](#graduate) [#needs_review](#needs_review) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="cse-courses-are-popular-how-do-we-decide-whom-to-admit-to-our-courses">CSE courses are popular; how do we decide whom to admit to our courses?</a>
@@ -298,13 +298,13 @@
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="csea-and-econ-how-are-they-different">CSE516A and Econ467: how are they different?</a>
  These courses overlap considerably but are worth taking in either order.
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="can-i-earn-money-outside-of-washington-university-while-on-an-f-visa">Can I earn money outside of Washington University while on an F1 visa?</a>
@@ -335,7 +335,7 @@
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="can-i-take-courses-at-other-universities-and-have-them-count-here">Can I take courses at other universities and have them count here?</a>
@@ -358,7 +358,7 @@
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#residency](#residency) [#transfercourses](#transfercourses) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="can-i-take-courses-outside-the-department-to-satisfy-core-requirements">Can I take courses outside the department to satisfy core requirements?</a>
@@ -379,7 +379,7 @@
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#residency](#residency) [#transfercourses](#transfercourses) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="can-the-same-course-satisfy-requirements-across-majors-between-seas-and-other-schools">Can the same course satisfy requirements across majors between SEAS and other schools?</a>
@@ -391,19 +391,19 @@
 
 
 
-<sub>[#academia](#academia) [#artsci](#artsci) [#courses](#courses) [#graduate](#graduate) [#math](#math) [#misc](#misc) [#needsreview](#needsreview) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#artsci](#artsci) [#courses](#courses) [#graduate](#graduate) [#math](#math) [#misc](#misc) [#needs_review](#needs_review) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="can-the-same-course-satisfy-requirements-across-majors-within-seas">Can the same course satisfy requirements across majors within SEAS?</a>
  At the school level, SEAS has no prohibition against the same course satisfying multiple requirements. For example, if CSE131 is required by both computer science and mechanical engineering, then it counts for both by satisfying each such requirement concurrently. If a course is required for electrical engineering, and it is allowed to count toward computer science, there is again no problem at the SEAS level concerning it satisfying both programs concurrently. Some programs of study in SEAS do have rules about double counting, but there are no such rules or restrictions in computer science or computer engineering.
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="do-i-have-to-take-cse-">Do I have to take CSE 347?</a>
  If you are dual degree and your effective first-year of entry is prior to our requring 347, then you do not have to take 347, but you must satisfy all of the requirements of the particular year you choose as your effective year of entry.
 
-<sub>[#academia](#academia) [#dualdegree](#dualdegree) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#dual_degree](#dual_degree) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="do-i-need-an-eit-account-for-cse--do-i-need-to-buy-a-computer">Do I need an EIT account for CSE131?  Do I need to buy a computer?</a>
@@ -416,7 +416,7 @@
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="do-i-need-any-computer-science-background-to-succeed-in-cse">Do I need any computer science background to succeed in CSE131?</a>
@@ -425,7 +425,7 @@
  * If you're looking for an interesting and worthwhile course, welcome!
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="do-i-need-to-take-cse--before-cse-">Do I need to take CSE 240 before CSE 247?</a>
@@ -454,7 +454,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="does-our-department-have-an-honor-society">Does our department have an honor society?</a>
@@ -462,7 +462,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
 [IEEE Computer Society](https://www.computer.org/). We also have a local ACM chapter that is described elsewhere in this FAQ.
 
 
-<sub>[#academia](#academia) [#getinvolved](#getinvolved) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#get_involved](#get_involved) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-are-tas-chosen--when-does-the-fantasy-draft-occur">How are TAs chosen?  When does the fantasy draft occur?</a>
@@ -474,7 +474,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
  * You are notified about the outcome, generally within a month of the draft's appearance.
 
 
-<sub>[#earnmoney](#earnmoney) [#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#studentlife](#studentlife) [#teachingassistant](#teachingassistant) [#undergraduate](#undergraduate) [#workingwithfaculty](#workingwithfaculty) [#workstudy](#workstudy)</sub>
+<sub>[#earn_money](#earn_money) [#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#student_life](#student_life) [#teaching_assistant](#teaching_assistant) [#undergraduate](#undergraduate) [#work_study](#work_study) [#working_with_faculty](#working_with_faculty)</sub>
 
 ---
 ## <a name="how-are-admissions-handled">How are admissions handled?</a>
@@ -487,7 +487,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
  The department has no say in these admissions, but if you have a point of contact in the department, that person can furnish a reference letter for you, if that person knows you well enough to provide a letter of value. Even so, it is unclear the role such letters play in the admissions decisions.
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-can-i-contribute-to-this-faq">How can I contribute to this FAQ?</a>
@@ -527,7 +527,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
 
 
 
-<sub>[#getinvolved](#getinvolved) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="how-can-i-find-out-what-i-still-need-to-do-to-meet-my-degree-requirements-and-graduate">How can I find out what I still need to do to meet my degree requirements and graduate?</a>
@@ -548,7 +548,7 @@ In addition, 247 assumes prior experience with Calculus concepts:
 
 
 
-<sub>[#academia](#academia) [#degree](#degree) [#gethelp](#gethelp) [#graduate](#graduate) [#needsreview](#needsreview) [#requirements](#requirements) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#degree](#degree) [#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#requirements](#requirements) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-can-i-get-involved-in-hackathons">How can I get involved in hackathons?</a>
@@ -579,7 +579,7 @@ Devpost is specifically for software developers and will frequently list corpora
 
 
 
-<sub>[#getinvolved](#getinvolved) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="how-can-i-get-involved-in-programming-contests">How can I get involved in programming contests?</a>
@@ -595,13 +595,13 @@ Devpost is specifically for software developers and will frequently list corpora
 
 
 
-<sub>[#acm](#acm) [#getinvolved](#getinvolved) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#programming](#programming) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#acm](#acm) [#get_involved](#get_involved) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-can-i-get-space-for-students-to-get-help-from-my-tas">How can I get space for students to get help from my TAs?</a>
  Pooled classrooms are released after the second week in a semester, and those are your best spaces for hosting TA hours. [Andrew Swafford](mailto:@s.andrew@wustl.edu) in our office can arrange for you to get space. If you need space before the second week, we have Jolley 408 set aside as a TA mentoring space.
 
-<sub>[#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#teachingassistant](#teachingassistant) [#undergraduate](#undergraduate)</sub>
+<sub>[#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#teaching_assistant](#teaching_assistant) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-can-i-place-out-of-a-course-if-i-think-i-already-know-that-courses-material--brwhat-happens-to-my-program-of-study-if-i-do-place-out">How can I place out of a course if I think I already know that course's material?  <br>What happens to my program of study if I do place out?</a>
@@ -636,7 +636,7 @@ Devpost is specifically for software developers and will frequently list corpora
 
 
 
-<sub>[#academia](#academia) [#apcredit](#apcredit) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#ap_credit](#ap_credit) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-arrange-to-study-abroad">How do I arrange to study abroad?</a>
@@ -668,7 +668,7 @@ Devpost is specifically for software developers and will frequently list corpora
 
 
 
-<sub>[#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-become-a-computer-programmerscientist">How do I become a computer programmer/scientist?</a>
@@ -704,7 +704,7 @@ On a final note, your real expertise as a programmer/computer scientist comes fr
 
 
 
-<sub>[#computerengineering](#computerengineering) [#computerscience](#computerscience) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer_engineering](#computer_engineering) [#computer_science](#computer_science) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-become-a-programmer-right-now-">How do I become a programmer right now? </a>
@@ -720,7 +720,7 @@ On a final note, your real expertise as a programmer/computer scientist comes fr
 * Make mistakes. Learn from them. Optimize your code. Repeat.
 
 
-<sub>[#computerengineering](#computerengineering) [#computerscience](#computerscience) [#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer_engineering](#computer_engineering) [#computer_science](#computer_science) [#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-change-my-open-program-in-computer-science-and-engineering">How do I change my open program in computer science and engineering?</a>
@@ -746,7 +746,7 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-do-csmathbrwhat-upper-level-electives-countbrcan-i-do-this-as-a-second-major">How do I do CS+Math?<br>What upper level electives count?<br>Can I do this as a second major?</a>
@@ -761,7 +761,7 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-minor-in-human-computer-interaction-hci">How do I earn a minor in Human-Computer Interaction (HCI)?</a>
@@ -771,7 +771,7 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 
 
 
-<sub>[#minor](#minor) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#minor](#minor) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-minor-in-bioinformatics">How do I earn a minor in bioinformatics?</a>
@@ -780,31 +780,31 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 
 
 
-<sub>[#academia](#academia) [#computerscience](#computerscience) [#minor](#minor) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_science](#computer_science) [#minor](#minor) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-minor-in-computer-engineering">How do I earn a minor in computer engineering?</a>
  You can't: we don't offer a minor in computer engineering. May we suggest a minor in computer science? While many computer engineering courses have prerequisites, you may find some courses such as 260M suitable for a minor in computer science that will provide you some background in computer engineering.
 
-<sub>[#computerengineering](#computerengineering) [#graduate](#graduate) [#minor](#minor) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer_engineering](#computer_engineering) [#graduate](#graduate) [#minor](#minor) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-minor-in-computer-science">How do I earn a minor in computer science?</a>
  The requirements for our minor are CSE131 (Introduction to Computer Science), CSE247 (Algorithms and Data Structures, and then three courses of your choosing that end with S, T, M, A, or E. You may also take CSE132, CSE240, or CSE347 and have it count toward the minor. At least 4 of your 5 courses must be traditional classroom courses offered by our department. One of your 5 courses can be outside the traditional classroom, as detailed here.
 
-<sub>[#computerscience](#computerscience) [#minor](#minor) [#misc](#misc) [#needsreview](#needsreview) [#residency](#residency) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer_science](#computer_science) [#minor](#minor) [#misc](#misc) [#needs_review](#needs_review) [#residency](#residency) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-second-major-in-computer-engineering">How do I earn a second major in computer engineering?</a>
  You can't: we don't offer a second major in computer engineering. May we suggest a second major in computer science, where you focus on computer engineering courework? Or perhaps you would like to make computer engineering your primary major?
 
-<sub>[#academia](#academia) [#computerengineering](#computerengineering) [#graduate](#graduate) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_engineering](#computer_engineering) [#graduate](#graduate) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-participation-credit-for-this-course">How do I earn participation credit for this course?</a>
  There are exercises included with each module, interspersed between the video segments. You earn participation credit by completing those exercises as best you can. Other opportunities may be available as announced or posted on the couse web page.
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-find-a-summer-internship">How do I find a summer internship?</a>
@@ -817,7 +817,7 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 	 + IDTech
 
 
-<sub>[#jobs](#jobs) [#needsreview](#needsreview)</sub>
+<sub>[#jobs](#jobs) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="how-do-i-find-out-about-research-opportunities-in-the-department">How do I find out about research opportunities in the department?</a>
@@ -859,7 +859,7 @@ Modes of conducting research with faculty
 
 
 
-<sub>[#academia](#academia) [#earnmoney](#earnmoney) [#getinvolved](#getinvolved) [#graduate](#graduate) [#independentstudy](#independentstudy) [#jobs](#jobs) [#needsreview](#needsreview) [#recommendationletters](#recommendationletters) [#research](#research) [#reu](#reu) [#studentlife](#studentlife) [#undergraduate](#undergraduate) [#workingwithfaculty](#workingwithfaculty) [#workstudy](#workstudy)</sub>
+<sub>[#academia](#academia) [#earn_money](#earn_money) [#get_involved](#get_involved) [#graduate](#graduate) [#independent_study](#independent_study) [#jobs](#jobs) [#needs_review](#needs_review) [#recommendation_letters](#recommendation_letters) [#research](#research) [#reu](#reu) [#student_life](#student_life) [#undergraduate](#undergraduate) [#work_study](#work_study) [#working_with_faculty](#working_with_faculty)</sub>
 
 ---
 ## <a name="how-do-i-frame-my-thinking-about-staying-for-a-masters-degree">How do I frame my thinking about staying for a master's degree?</a>
@@ -876,7 +876,7 @@ Modes of conducting research with faculty
 
 
 
-<sub>[#academia](#academia) [#getinvolved](#getinvolved) [#graduate](#graduate) [#masters](#masters) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#get_involved](#get_involved) [#graduate](#graduate) [#masters](#masters) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-prepare-for-and-find-an-internship">How do I prepare for and find an internship?</a>
@@ -905,7 +905,7 @@ Modes of conducting research with faculty
  * Establish a relationship with faculty so that they can supply letters of recommendation. There is advice elsewhere in this FAQ about that.
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#recommendationletters](#recommendationletters) [#undergraduate](#undergraduate) [#workingwithfaculty](#workingwithfaculty)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#recommendation_letters](#recommendation_letters) [#undergraduate](#undergraduate) [#working_with_faculty](#working_with_faculty)</sub>
 
 ---
 ## <a name="how-do-i-sign-up-for-summer-classes">How do I sign up for summer classes?</a>
@@ -913,7 +913,7 @@ Modes of conducting research with faculty
 [summer school enrollment form](https://wustl.az1.qualtrics.com/jfe/form/SV_1FTdFrEambW5pf7) found on our 
 [summer school website](https://engineering.wustl.edu/current-students/student-services/Pages/summer-school.aspx).
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-study-cse-while-preparing-for-medical-school">How do I study CSE while preparing for medical school?</a>
@@ -925,7 +925,7 @@ Modes of conducting research with faculty
 
  Once you declare your interest in medicine, you will be assigned a pre-med advisor in your primary school. That advisor will make sure you stay on track to be ready for the MCAT and for medical school.
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-subscribe-the-the-departments-emjobsem-email-list">How do I subscribe the the department's <EM>jobs</EM> email list?</a>
@@ -934,7 +934,7 @@ You can join the list to automatically get emails about jobs by sending an empty
 Each time you get a message from the list it will include a footer that describes how you can leave the list if you no longer want to receive these announcements.
 
 
-<sub>[#jobs](#jobs) [#needsreview](#needsreview)</sub>
+<sub>[#jobs](#jobs)</sub>
 
 ---
 ## <a name="how-do-the-honors-math-courses-count">How do the honors math courses count?</a>
@@ -950,7 +950,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-does-independent-study-work">How does independent study work?</a>
@@ -981,7 +981,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#credit](#credit) [#curriculum](#curriculum) [#getinvolved](#getinvolved) [#graduate](#graduate) [#independentstudy](#independentstudy) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#credit](#credit) [#curriculum](#curriculum) [#get_involved](#get_involved) [#graduate](#graduate) [#independent_study](#independent_study) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-does-passfail-work">How does pass/fail work?</a>
@@ -1009,7 +1009,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#needsreview](#needsreview) [#passfail](#passfail) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#needs_review](#needs_review) [#pass_fail](#pass_fail) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-does-the-bsms-work--when-do-i-declare-my-interest">How does the BS/MS work?  When do I declare my interest?</a>
@@ -1071,7 +1071,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#artsci](#artsci) [#graduate](#graduate) [#masters](#masters) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#artsci](#artsci) [#graduate](#graduate) [#masters](#masters) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-does-the-cse-placement-exam-work">How does the CSE131 placement exam work?</a>
@@ -1081,7 +1081,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#apcredit](#apcredit) [#cse](#cse) [#minor](#minor) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#ap_credit](#ap_credit) [#cse](#cse) [#minor](#minor) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-is-csmath-different-from-a-double-second-major">How is CS+Math different from a double (second) major?</a>
@@ -1093,7 +1093,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#math](#math) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-is-physics-counted-for-our-programs">How is physics counted for our programs?</a>
@@ -1105,7 +1105,7 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#graduate](#graduate) [#needsreview](#needsreview) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
+<sub>[#graduate](#graduate) [#needs_review](#needs_review) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-much-attention-should-i-pay-to-a-courses-stated-prerequisites">How much attention should I pay to a course's stated prerequisites?</a>
@@ -1129,19 +1129,19 @@ Each time you get a message from the list it will include a footer that describe
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#olin](#olin) [#prerequisites](#prerequisites) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#olin](#olin) [#prerequisites](#prerequisites) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-much-time-do-i-spend-on-a-course-here">How much time do I spend on a course here?</a>
  Our general rule of thumb is that a 3 unit course takes somewhere between 10–12 hours of your time a week, including the time you spend in lecture. For a project, thesis, or independent study, a 15-week semester would therefore take 150–180 hours of your time. If you are interested in a 6 unit project it would take twice that, and that's usually not possible in a single semester, so most 6-unit projects and such are accomplished in two semesters.
 
-<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#independentstudy](#independentstudy) [#masters](#masters) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#independent_study](#independent_study) [#masters](#masters) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-much-time-should-i-expect-to-spend-on-cse">How much time should I expect to spend on CSE131?</a>
  CSE131 emphasises learning by doing. Most of your time outside of class will be spent on lab assignments. You will spend very little time reading, since everything you need to know will be covered in lecture, studio, or in the lab assignments. Since CSE131 is a 3 unit course, you should expect to spend about 10 hours per week on average, including time spent watching videos, doing assignemnts, and attending studios. Some weeks will require more time, some will require less. 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-should-i-back-up-my-work-on-my-computer">How should I back up my work on my computer?</a>
@@ -1154,7 +1154,7 @@ Each time you get a message from the list it will include a footer that describe
 [box](https://box.wustl.edu/) or other such providers.
 
 
-<sub>[#academia](#academia) [#computer](#computer) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#academia](#academia) [#computer](#computer) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="how-should-i-prepare-for-a-hackathon">How should I prepare for a Hackathon?</a>
@@ -1182,7 +1182,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#getinvolved](#getinvolved) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="how-to-i-apply-for-reu-programs">How to I apply for REU programs?</a>
@@ -1203,7 +1203,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#academia](#academia) [#earnmoney](#earnmoney) [#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#recommendationletters](#recommendationletters) [#research](#research) [#reu](#reu) [#studentlife](#studentlife) [#undergraduate](#undergraduate) [#workingwithfaculty](#workingwithfaculty) [#workstudy](#workstudy)</sub>
+<sub>[#academia](#academia) [#earn_money](#earn_money) [#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#recommendation_letters](#recommendation_letters) [#research](#research) [#reu](#reu) [#student_life](#student_life) [#undergraduate](#undergraduate) [#work_study](#work_study) [#working_with_faculty](#working_with_faculty)</sub>
 
 ---
 ## <a name="i-accepted-a-job-offer-with-company-x-but-have-since-received-a-more-attracive-offer-from-company-y-what-should-i-do">I accepted a job offer with company X but have since received a more attracive offer from company Y. What should I do?</a>
@@ -1230,7 +1230,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#jobs](#jobs) [#needsreview](#needsreview)</sub>
+<sub>[#jobs](#jobs) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="i-am-in-one-labstudio-section-and-need-to-switch-to-another--what-should-i-do">I am in one lab/studio section and need to switch to another.  What should I do?</a>
@@ -1239,7 +1239,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-am-on-the-wait-list-for-a-course-what-should-i-do">I am on the wait list for a course. What should I do?</a>
@@ -1258,14 +1258,14 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
  You are allowed to register for up to 21 units, so you may have to make
 (strategic) choices about where to register to get the courses you want.
 
-<sub>[#academia](#academia) [#cse](#cse) [#gethelp](#gethelp) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#cse](#cse) [#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-am-on-the-waiting-list-for-cse-or-for-the-lab-section-i-need--will-i-be-able-to-take-the-course">I am on the waiting list for CSE131 or for the lab section I need.  Will I be able to take the course?</a>
  Almost certainly!
 **Be sure to do the work on the course calendar and attend studios and labs.** In the past, we have been able to accommodate everyone from the waiting list.
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-am-primarily-interested-in-becoming-a-software-engineer-what-courses-should-i-take">I am primarily interested in becoming a software engineer; what courses should I take?</a>
@@ -1296,7 +1296,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#programming](#programming) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do">I am struggling and feeling overwhelmed with my work here; what should I do?</a>
@@ -1310,13 +1310,13 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#gethelp](#gethelp) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes">I am struggling and need some help.  Is tutoring available for CSE classes?</a>
  Yes. Dean Chris Ramsay keeps a list of available tutors for classes and he can try to match you with somebody who can help. The relevant web page at Engineering Student Services (ESS) is [here](https://engineering.wustl.edu/current-students/student-services/Pages/advising.aspx). If you are primariy a SEAS student you may receive up to 4 hours of tutoring free through ESS. Otherwise, tutors can still be found but you would have to pay.
 
-<sub>[#academia](#academia) [#cse](#cse) [#gethelp](#gethelp) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#cse](#cse) [#get_help](#get_help) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-cannot-access-my-repository--what-should-i-do">I cannot access my repository.  What should I do?</a>
@@ -1333,7 +1333,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-a-conflict-with-one-of-my-exams-in-this-class--what-should-i-do">I have a conflict with one of my exams in this class.  What should I do?</a>
@@ -1346,13 +1346,13 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-accommodation-on-timed-exams-and-quizzes--how-do-i-arrange-to-take-these-at-cornerstone">I have accommodation on timed exams and quizzes.  How do I arrange to take these at Cornerstone?</a>
  Please present your accommodation documentation to the instructor the first week of class. 
 
-<sub>[#cse](#cse) [#gethelp](#gethelp) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-enjoyed---what-course-should-i-take-next">I have enjoyed 131.  What course should I take next?</a>
@@ -1368,7 +1368,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-installed-eclipse-on-my-windows-computer--however-when-i-follow-the-instructions-the-relevant-menus-dont-seem-to-be-there">I have installed eclipse on my Windows computer.  However, when I follow the instructions, the relevant menus don't seem to be there.</a>
@@ -1377,7 +1377,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-some-programming-experience--will-i-be-bored-in-cse">I have some programming experience.  Will I be bored in CSE131?</a>
@@ -1386,7 +1386,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-have-to-take-math--as-part-of-my-studies-for-a-math-major-or-minor--can-this-count-toward-my-cse-studies">I have to take Math 310 as part of my studies for a math major or minor?  Can this count toward my CSE studies?</a>
@@ -1402,7 +1402,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#math](#math) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#math](#math) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="i-need-a-laptop-for-my-cse-work-and-dont-have-one-that-works-what-should-i-do">I need a laptop for my CSE work and don't have one that works; what should I do?</a>
@@ -1411,7 +1411,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#computer](#computer) [#gethelp](#gethelp) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer](#computer) [#get_help](#get_help) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="id-like-to-help-out-with-grading-and-earn-some-money--how-do-i-do-that">I'd like to help out with grading and earn some money.  How do I do that?</a>
@@ -1427,13 +1427,13 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#studentlife](#studentlife) [#teachingassistant](#teachingassistant) [#undergraduate](#undergraduate)</sub>
+<sub>[#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#student_life](#student_life) [#teaching_assistant](#teaching_assistant) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="im-having-trouble-with-my-computer--where-can-i-get-help">I'm having trouble with my computer.  Where can I get help?</a>
  Try the EIT/CEC help desk in Lopata Hall on the fourth floor. If your computer is not working, use a lab computer until yours is fixed so that you don't fall behind in your work.
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="if-cse-is-waived-do-i-have-to-take-another-course-instead">If CSE131 is waived do I have to take another course instead?</a>
@@ -1442,7 +1442,7 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 
 
 
-<sub>[#academia](#academia) [#cse](#cse) [#graduate](#graduate) [#minor](#minor) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#cse](#cse) [#graduate](#graduate) [#minor](#minor) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="if-i-am-not-satisfied-with-a-grade-i-received-on-an-assignment-or-in-a-course-what-should-i-do">If I am not satisfied with a grade I received on an assignment or in a course, what should I do?</a>
@@ -1497,7 +1497,7 @@ What steps do you take?
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="if-i-retake-a-course-what-happens-on-my-transcript-and-how-does-this-affect-my-gpa">If I retake a course, what happens on my transcript and how does this affect my GPA?</a>
@@ -1514,7 +1514,7 @@ What steps do you take?
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#plagiarism](#plagiarism) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#plagiarism](#plagiarism) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="if-i-withdraw-from-a-course-what-shows-up-on-my-transcript-and-how-does-the-dropped-course-affect-my-gpa">If I withdraw from a course, what shows up on my transcript and how does the dropped course affect my GPA?</a>
@@ -1528,7 +1528,7 @@ What steps do you take?
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="is-cse-a-weed-out-course">Is CSE131 a weed-out course?</a>
@@ -1544,7 +1544,7 @@ What steps do you take?
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="is-it-ever-worth-it-to-cheat">Is it ever worth it to cheat?</a>
@@ -1579,7 +1579,7 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#academia](#academia) [#academicintegrity](#academicintegrity) [#misc](#misc) [#needsreview](#needsreview) [#plagiarism](#plagiarism)</sub>
+<sub>[#academia](#academia) [#academic_integrity](#academic_integrity) [#misc](#misc) [#needs_review](#needs_review) [#plagiarism](#plagiarism)</sub>
 
 ---
 ## <a name="is-there-a-student-group-for-women-in-computer-science-or-computer-engineering">Is there a student group for women in computer science or computer engineering?</a>
@@ -1592,14 +1592,14 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#acm](#acm) [#getinvolved](#getinvolved) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#acm](#acm) [#get_involved](#get_involved) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="is-there-a-student-group-in-our-school">Is there a student group in our school?</a>
  Yes! All SEAS students are invited to particpate in
 [EnCouncil](http://encouncil.wustl.edu/). They organize social and academic events, and our faculty and administration look to EnCouncil to provide feedback about our offerings and programs.
 
-<sub>[#getinvolved](#getinvolved) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="is-there-a-student-group-within-our-department">Is there a student group within our department?</a>
@@ -1609,7 +1609,7 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#acm](#acm) [#getinvolved](#getinvolved) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#acm](#acm) [#get_involved](#get_involved) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="is-there-a-textbook-for-cse">Is there a textbook for CSE131?</a>
@@ -1622,13 +1622,13 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="is-there-any-news-i-should-see-about-registration">Is there any news I should see about registration?</a>
  Yes! Every semester [this document](https://docs.google.com/document/d/1czTqasUWijOKA2ZMoYvtKv_1yhNwH2g9q_Wc44GqyCI/edit?usp=sharing) is revised to provide up-to-date registration information.
 
-<sub>[#academia](#academia) [#gethelp](#gethelp) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="my-employer-wants-a-letter-from-the-department-for-my-green-card-application-how-do-i-do-that">My employer wants a letter from the department for my green card application. How do I do that?</a>
@@ -1642,7 +1642,7 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#jobs](#jobs) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#jobs](#jobs) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="my-plans-for-summer--fell-through-due-to-covid--what-should-i-do">My plans for Summer 2020 fell through due to COVID-19. What should I do?</a>
@@ -1672,7 +1672,7 @@ In the short-term and long-term, it is never worth it to cheat. There is always 
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#getinvolved](#getinvolved) [#graduate](#graduate) [#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#get_involved](#get_involved) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="other-ways-to-get-involved">Other ways to get involved</a>
@@ -1699,7 +1699,7 @@ Answer questions and spend time with online programming communities, such as:
 
 
 
-<sub>[#getinvolved](#getinvolved) [#misc](#misc) [#needsreview](#needsreview) [#programming](#programming) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="reading-list">Reading list</a>
@@ -1733,7 +1733,7 @@ Productivity
 
 
 
-<sub>[#getinvolved](#getinvolved) [#misc](#misc) [#needsreview](#needsreview) [#programming](#programming) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="should-i-consider-an-unpaid-internship">Should I consider an unpaid internship?</a>
@@ -1797,7 +1797,7 @@ credit
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#independentstudy](#independentstudy) [#jobs](#jobs) [#misc](#misc) [#needsreview](#needsreview) [#research](#research) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#independent_study](#independent_study) [#jobs](#jobs) [#misc](#misc) [#needs_review](#needs_review) [#research](#research) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="should-i-consider-becoming-a-ta">Should I consider becoming a TA?</a>
@@ -1825,7 +1825,7 @@ credit
 
 
 
-<sub>[#academia](#academia) [#earnmoney](#earnmoney) [#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#needsreview](#needsreview) [#recommendationletters](#recommendationletters) [#studentlife](#studentlife) [#teachingassistant](#teachingassistant) [#undergraduate](#undergraduate) [#workingwithfaculty](#workingwithfaculty) [#workstudy](#workstudy)</sub>
+<sub>[#academia](#academia) [#earn_money](#earn_money) [#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#needs_review](#needs_review) [#recommendation_letters](#recommendation_letters) [#student_life](#student_life) [#teaching_assistant](#teaching_assistant) [#undergraduate](#undergraduate) [#work_study](#work_study) [#working_with_faculty](#working_with_faculty)</sub>
 
 ---
 ## <a name="should-i-do-a-project-or-thesis-for-my-masters-studies-or-fulfill-my-requirements-with-courses-alone--can-i-switch-between-project-and-thesis-credits">Should I do a project or thesis for my master's studies, or fulfill my requirements with courses alone?  Can I switch between project and thesis credits?</a>
@@ -1847,13 +1847,13 @@ credit
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#masters](#masters) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#masters](#masters) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="should-i-get-credit-or-pay-for-my-independent-study-or-research-with-faculty">Should I get credit or pay for my independent study or research with faculty?</a>
  It's really between you and your research or independent study mentor. Some students prefer credit, as it makes progress toward their degree; others prefer to be paid
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#independentstudy](#independentstudy) [#jobs](#jobs) [#needsreview](#needsreview) [#research](#research) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#independent_study](#independent_study) [#jobs](#jobs) [#needs_review](#needs_review) [#research](#research) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="should-i-switch-a-course-to-passfail-grading-in-the-springnbsp-semester">Should I switch a course to pass/fail grading in the Spring&nbsp;2020 semester?</a>
@@ -1887,7 +1887,7 @@ credit
  If you still have concerns regarding the implication of selecting a pass/fail option for a course this semester, you can reach out to the department's [chair](mailto:chair@cse.wustl.edu) or 
 [associate chair](mailto:associatechair@cse.wustl.edu) for additional assistance.
 
-<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#needsreview](#needsreview) [#passfail](#passfail) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#credit](#credit) [#graduate](#graduate) [#needs_review](#needs_review) [#pass_fail](#pass_fail) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-are-residency-requirements">What are residency requirements?</a>
@@ -1902,7 +1902,7 @@ credit
  * The residency requirements for our department are articulated elsewhere in this FAQ.
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#residency](#residency) [#transfercourses](#transfercourses) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-are-the-core-courses-for-computer-science">What are the core courses for computer science?</a>
@@ -1914,7 +1914,7 @@ credit
  * The [bioinformatics minor](https://cse.wustl.edu/undergraduate/programs/Pages/minors.aspx#minorbio).
 
 
-<sub>[#academia](#academia) [#computerscience](#computerscience) [#courses](#courses) [#curriculum](#curriculum) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_science](#computer_science) [#courses](#courses) [#curriculum](#curriculum) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#requirements](#requirements) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-courses-count-toward-my-major-or-minor-from-outside-the-cse-departmentbrwhat-are-our-departments-residency-requirements">What courses count toward my major or minor from outside the CSE department?<br>What are our department's residency requirements?</a>
@@ -1942,7 +1942,7 @@ credit
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#residency](#residency) [#transfercourses](#transfercourses) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-courses-outside-the-cse-department-should-i-take">What courses outside the CSE department should I take?</a>
@@ -1967,7 +1967,7 @@ credit
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#minor](#minor) [#needsreview](#needsreview) [#passfail](#passfail) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#minor](#minor) [#needs_review](#needs_review) [#pass_fail](#pass_fail) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-courses-should-i-take-if-i-am-interested-in-machine-learning">What courses should I take if I am interested in machine learning?</a>
@@ -1990,13 +1990,13 @@ credit
 
 
 
-<sub>[#academia](#academia) [#misc](#misc) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#misc](#misc) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-do-our-classrooms-look-like-and-how-many-people-can-they-seat">What do our classrooms look like and how many people can they seat?</a>
  Take a look [here](https://teachingcenter.wustl.edu/classrooms/directory/).
 
-<sub>[#academia](#academia) [#misc](#misc) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#misc](#misc) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-do-our-graduates-do">What do our graduates do?</a>
@@ -2015,7 +2015,7 @@ credit
 
 
 
-<sub>[#jobs](#jobs) [#needsreview](#needsreview)</sub>
+<sub>[#jobs](#jobs) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-does-ilecture-freei-mean--how-is-this-course-different-from-a-typical-lecture-class">What does <i>lecture-free</i> mean?  How is this course different from a typical lecture class?</a>
@@ -2030,7 +2030,7 @@ credit
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-does-a-dean-do">What does a dean do?</a>
@@ -2042,14 +2042,14 @@ credit
 
 
 
-<sub>[#academia](#academia) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-does-a-provost-do">What does a provost do?</a>
  The provost is the chief academic officer at a university. The schools of our institution are organized to be relatively independent. The provost looks for opportunities for advancement of teaching, scholarship, and learning across our schools. The web page for
 [our provost Beverly Wendland](https://provost.wustl.edu/) shows the nature and breadth of activities associated with our provost's office.
 
-<sub>[#academia](#academia) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-funding-options-are-available-to-support-my-graduate-studies">What funding options are available to support my graduate studies?</a>
@@ -2108,19 +2108,19 @@ credit
 
 
 
-<sub>[#academia](#academia) [#getinvolved](#getinvolved) [#graduate](#graduate) [#jobs](#jobs) [#masters](#masters) [#needsreview](#needsreview) [#research](#research) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#get_involved](#get_involved) [#graduate](#graduate) [#jobs](#jobs) [#masters](#masters) [#needs_review](#needs_review) [#research](#research) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-csenbspn--how-is-it-different-from-">What is CSE&nbsp;501N?  How is it different from 131?</a>
  The courses are identical in all aspects of the work you do: labs, studios, exams, and quizzes. Some students take this course as preparation for graduate studies in computer science, or to assist in their graduate studies in other disciplines. Such students enroll in this course at the graduate level, using CSE 501N.
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-a-faq">What is a FAQ?</a>
  That's a Frequently Asked Question!
 
-<sub>[#misc](#misc) [#needsreview](#needsreview)</sub>
+<sub>[#misc](#misc) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-is-a-hackathon-and-why-should-i-get-involved">What is a hackathon and why should I get involved?</a>
@@ -2153,7 +2153,7 @@ Some well-known or large Hackathon events and projects include:
 
 
 
-<sub>[#getinvolved](#getinvolved) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="what-is-a-senior-thesis-and-should-i-do-one">What is a senior thesis and should I do one?</a>
@@ -2174,7 +2174,7 @@ Some well-known or large Hackathon events and projects include:
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needsreview](#needsreview) [#research](#research) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#research](#research) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-academic-integrity-and-how-does-the-academic-integrity-process-work">What is academic integrity and how does the academic integrity process work?</a>
@@ -2226,19 +2226,19 @@ Some well-known or large Hackathon events and projects include:
 
 
 
-<sub>[#academia](#academia) [#academicintegrity](#academicintegrity) [#misc](#misc) [#needsreview](#needsreview) [#plagiarism](#plagiarism)</sub>
+<sub>[#academia](#academia) [#academic_integrity](#academic_integrity) [#misc](#misc) [#needs_review](#needs_review) [#plagiarism](#plagiarism)</sub>
 
 ---
 ## <a name="what-is-recursion">What is recursion?</a>
  See recursion (yes we had to do this).
 
-<sub>[#needsreview](#needsreview)</sub>
+<sub>[#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-cse--and-cse-e">What is the difference between CSE 400 and CSE 400E?</a>
  We have set things up so 400E counts as *elective credit* for students in CSE programs. You are allowed a certain number of elective course credits, and 400E will count toward that. CSE 400 counts as general credit at the university, but not toward a student's elective credits in our department.
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#independentstudy](#independentstudy) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#independent_study](#independent_study) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-cse-and-cser">What is the difference between CSE131 and CSE131R?</a>
@@ -2258,7 +2258,7 @@ Some well-known or large Hackathon events and projects include:
 
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-a-emsecond-degreeem-and-a-emsecond-majorem">What is the difference between a <EM>second degree</EM> and a <EM>second major</EM>?</a>
@@ -2290,7 +2290,7 @@ rules for multiple degrees in the bulletin where she will discover she needs mor
 
 
 
-<sub>[#academia](#academia) [#degree](#degree) [#dualdegree](#dualdegree) [#graduate](#graduate) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#degree](#degree) [#dual_degree](#dual_degree) [#graduate](#graduate) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-a-first-primary-major-in-computer-science-and-a-second-major-in-computer-science">What is the difference between a first (primary) major in computer science and a second major in computer science?</a>
@@ -2306,7 +2306,7 @@ rules for multiple degrees in the bulletin where she will discover she needs mor
 
 
 
-<sub>[#academia](#academia) [#computerscience](#computerscience) [#misc](#misc) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_science](#computer_science) [#misc](#misc) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-computer-science-cs-and-computer-engineering-coe">What is the difference between computer science (CS) and computer engineering (CoE)?</a>
@@ -2327,7 +2327,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#computerengineering](#computerengineering) [#computerscience](#computerscience) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_engineering](#computer_engineering) [#computer_science](#computer_science) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-is-the-difference-between-my--year-advisor-and-my-departmental-advisor">What is the difference between my 4-year advisor and my departmental advisor?</a>
@@ -2367,7 +2367,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-kind-of-computer-should-i-have-for-studies-in-computer-science-or-computer-engineering">What kind of computer should I have for studies in computer science or computer engineering?</a>
@@ -2380,7 +2380,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
  * Some students seem to find cheaper installations of operating systems via nonstandard vendors. Please steer clear of those, as the software we use does not always work well on nonstandard installations. If you stop by [EIT](https://engineering.wustl.edu/our-school/leadership/offices/engineering-it/Pages/default.aspx) they can often provide you with standard installations of common software.
 
 
-<sub>[#computer](#computer) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#computer](#computer) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="what-language-does-csen-use--do-i-have-to-have-taken-csen">What language does CSE247/502N use?  Do I have to have taken CSE131/501N?</a>
@@ -2395,7 +2395,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#masters](#masters) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#masters](#masters) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-probabilitystatistics-course-should-i-take">What probability/statistics course should I take?</a>
@@ -2425,7 +2425,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#misc](#misc) [#needsreview](#needsreview) [#olin](#olin) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#misc](#misc) [#needs_review](#needs_review) [#olin](#olin) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-programming-languages-do-we-teach-in-our-curriculum">What programming languages do we teach in our curriculum?</a>
@@ -2443,7 +2443,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#misc](#misc) [#needsreview](#needsreview) [#programming](#programming)</sub>
+<sub>[#misc](#misc) [#needs_review](#needs_review) [#programming](#programming)</sub>
 
 ---
 ## <a name="what-web-design-courses-can-i-take">What web design courses can I take?</a>
@@ -2458,7 +2458,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="when-am-i-allowed-to-collaborate-on-assignments">When am I allowed to collaborate on assignments?</a>
@@ -2481,7 +2481,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#academicintegrity](#academicintegrity) [#misc](#misc) [#needsreview](#needsreview) [#plagiarism](#plagiarism)</sub>
+<sub>[#academia](#academia) [#academic_integrity](#academic_integrity) [#misc](#misc) [#needs_review](#needs_review) [#plagiarism](#plagiarism)</sub>
 
 ---
 ## <a name="when-and-how-often-should-i-meet-with-my-departmental-advisorbrwhat-kind-of-advice-should-i-expect-my-advisor-to-provide">When and how often should I meet with my departmental advisor?<br>What kind of advice should I expect my advisor to provide?</a>
@@ -2515,7 +2515,7 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#minor](#minor) [#needsreview](#needsreview) [#secondmajor](#secondmajor) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#minor](#minor) [#needs_review](#needs_review) [#second_major](#second_major) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="when-trying-to-commit-or-update-i-have-conflicts-what-do-i-do">When trying to commit or update I have conflicts, what do I do?</a>
@@ -2537,20 +2537,20 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 		 - `Override and commit`: this indicates that you want your version of the file to win. Your local version then replaced the one at the server. You can always retrieve any previously committed version from the server.+ When done, return to the `Java` view and commit your work as usual.* If in doubt, ask the TAs or instructor.
 
 
-<sub>[#cse](#cse) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="where-can-i-find-the-form-i-need-to-fill-out-for-independent-study">Where can I find the form I need to fill out for independent study?</a>
  You can find it
  [here](https://wustl.app.box.com/s/0h2zmsnvocx7ay4wyedfon79g9j919gk)
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#independentstudy](#independentstudy) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#independent_study](#independent_study) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="where-can-i-learn-more-about-cyber-security">Where can I learn more about cyber security?</a>
  Cybersecurity is a highly integrated field and requires knowledge of networking, systems software, and programming. Taking a combination of CSE 473 and CSE 361 provides a strong foundation in these concepts. There are also online resources that can teach these subjects, such as [this free one]( https://www.cybrary.it/), which provides excellent courses for all levels.
 
-<sub>[#academia](#academia) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="where-do-cse-students-study-abroad">Where do CSE students study abroad?</a>
@@ -2626,7 +2626,7 @@ Requirements
 
 
 
-<sub>[#needsreview](#needsreview) [#studentlife](#studentlife) [#undergraduate](#undergraduate)</sub>
+<sub>[#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="where-do-i-look-to-see-the-various-dates-pertaining-to-our-academic-calendar">Where do I look to see the various dates pertaining to our academic calendar?</a>
@@ -2635,7 +2635,7 @@ Requirements
 
 
 
-<sub>[#academia](#academia) [#needsreview](#needsreview)</sub>
+<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
 
 ---
 ## <a name="which-is-better-a-mac-or-a-pc">Which is better, a mac or a pc?</a>
@@ -2654,7 +2654,7 @@ There are only a few CSE courses that require a specific operating systems and t
 * [A welcoming city](https://www.nytimes.com/2018/03/14/travel/st-louis-budget-affordable.html)* [Explore St. Louis](https://www.youtube.com/user/stlouiscvc/videos)* [A day in St. Louis](https://www.youtube.com/watch?v=FsAd1CTlDSo)
 
 
-<sub>[#getinvolved](#getinvolved) [#misc](#misc) [#needsreview](#needsreview) [#studentlife](#studentlife)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="why-should-i-study-computer-science-or-computer-engineering">Why should I study computer science or computer engineering?</a>
@@ -2670,7 +2670,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 
 
-<sub>[#computerengineering](#computerengineering) [#computerscience](#computerscience) [#cse](#cse) [#graduate](#graduate) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#computer_engineering](#computer_engineering) [#computer_science](#computer_science) [#cse](#cse) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="why-would-i-consider-transferring-schools">Why would I consider transferring schools?</a>
@@ -2696,7 +2696,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 
 
-<sub>[#academia](#academia) [#artsci](#artsci) [#misc](#misc) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#artsci](#artsci) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="with-what-frequency-are-courses-offered">With what frequency are courses offered?</a>
@@ -2752,7 +2752,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 
 
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needsreview](#needsreview) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
 # Questions by Label
@@ -2909,7 +2909,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [With what frequency are courses offered?](#with-what-frequency-are-courses-offered)
 
-## <a name="academicintegrity"></a>academicintegrity
+## <a name="academic_integrity"></a>academic_integrity
 
 [Is it ever worth it to cheat?](#is-it-ever-worth-it-to-cheat)
 
@@ -2925,7 +2925,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Is there a student group within our department?](#is-there-a-student-group-within-our-department)
 
-## <a name="apcredit"></a>apcredit
+## <a name="ap_credit"></a>ap_credit
 
 [How can I place out of a course if I think I already know that course's material?  <br>What happens to my program of study if I do place out?](#how-can-i-place-out-of-a-course-if-i-think-i-already-know-that-courses-material--brwhat-happens-to-my-program-of-study-if-i-do-place-out)
 
@@ -2949,7 +2949,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Which is better, a mac or a pc?](#which-is-better-a-mac-or-a-pc)
 
-## <a name="computerengineering"></a>computerengineering
+## <a name="computer_engineering"></a>computer_engineering
 
 [How do I become a computer programmer/scientist?](#how-do-i-become-a-computer-programmerscientist)
 
@@ -2963,7 +2963,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Why should I study computer science or computer engineering?](#why-should-i-study-computer-science-or-computer-engineering)
 
-## <a name="computerscience"></a>computerscience
+## <a name="computer_science"></a>computer_science
 
 [How do I become a computer programmer/scientist?](#how-do-i-become-a-computer-programmerscientist)
 
@@ -3087,13 +3087,13 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What is the difference between a <EM>second degree</EM> and a <EM>second major</EM>?](#what-is-the-difference-between-a-emsecond-degreeem-and-a-emsecond-majorem)
 
-## <a name="dualdegree"></a>dualdegree
+## <a name="dual_degree"></a>dual_degree
 
 [Do I have to take CSE 347?](#do-i-have-to-take-cse-)
 
 [What is the difference between a <EM>second degree</EM> and a <EM>second major</EM>?](#what-is-the-difference-between-a-emsecond-degreeem-and-a-emsecond-majorem)
 
-## <a name="earnmoney"></a>earnmoney
+## <a name="earn_money"></a>earn_money
 
 [How are TAs chosen?  When does the fantasy draft occur?](#how-are-tas-chosen--when-does-the-fantasy-draft-occur)
 
@@ -3103,7 +3103,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Should I consider becoming a TA?](#should-i-consider-becoming-a-ta)
 
-## <a name="gethelp"></a>gethelp
+## <a name="get_help"></a>get_help
 
 [How can I find out what I still need to do to meet my degree requirements and graduate?](#how-can-i-find-out-what-i-still-need-to-do-to-meet-my-degree-requirements-and-graduate)
 
@@ -3119,7 +3119,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Is there any news I should see about registration?](#is-there-any-news-i-should-see-about-registration)
 
-## <a name="getinvolved"></a>getinvolved
+## <a name="get_involved"></a>get_involved
 
 [Does our department have an honor society?](#does-our-department-have-an-honor-society)
 
@@ -3315,7 +3315,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [With what frequency are courses offered?](#with-what-frequency-are-courses-offered)
 
-## <a name="independentstudy"></a>independentstudy
+## <a name="independent_study"></a>independent_study
 
 [How do I find out about research opportunities in the department?](#how-do-i-find-out-about-research-opportunities-in-the-department)
 
@@ -3481,7 +3481,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Why would I consider transferring schools?](#why-would-i-consider-transferring-schools)
 
-## <a name="needsreview"></a>needsreview
+## <a name="needs_review"></a>needs_review
 
 [Am I allowed to follow the requirements from a year other than my year of entry to Washington University?](#am-i-allowed-to-follow-the-requirements-from-a-year-other-than-my-year-of-entry-to-washington-university)
 
@@ -3558,8 +3558,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [How do I sign up for summer classes?](#how-do-i-sign-up-for-summer-classes)
 
 [How do I study CSE while preparing for medical school?](#how-do-i-study-cse-while-preparing-for-medical-school)
-
-[How do I subscribe the the department's <EM>jobs</EM> email list?](#how-do-i-subscribe-the-the-departments-emjobsem-email-list)
 
 [How do the honors math courses count?](#how-do-the-honors-math-courses-count)
 
@@ -3745,7 +3743,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What probability/statistics course should I take?](#what-probabilitystatistics-course-should-i-take)
 
-## <a name="passfail"></a>passfail
+## <a name="pass_fail"></a>pass_fail
 
 [How does pass/fail work?](#how-does-passfail-work)
 
@@ -3781,7 +3779,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What programming languages do we teach in our curriculum?](#what-programming-languages-do-we-teach-in-our-curriculum)
 
-## <a name="recommendationletters"></a>recommendationletters
+## <a name="recommendation_letters"></a>recommendation_letters
 
 [How do I find out about research opportunities in the department?](#how-do-i-find-out-about-research-opportunities-in-the-department)
 
@@ -3837,7 +3835,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How to I apply for REU programs?](#how-to-i-apply-for-reu-programs)
 
-## <a name="secondmajor"></a>secondmajor
+## <a name="second_major"></a>second_major
 
 [How do I do CS+Math?<br>What upper level electives count?<br>Can I do this as a second major?](#how-do-i-do-csmathbrwhat-upper-level-electives-countbrcan-i-do-this-as-a-second-major)
 
@@ -3857,7 +3855,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [When and how often should I meet with my departmental advisor?<br>What kind of advice should I expect my advisor to provide?](#when-and-how-often-should-i-meet-with-my-departmental-advisorbrwhat-kind-of-advice-should-i-expect-my-advisor-to-provide)
 
-## <a name="studentlife"></a>studentlife
+## <a name="student_life"></a>student_life
 
 [Can I earn money outside of Washington University while on an F1 visa?](#can-i-earn-money-outside-of-washington-university-while-on-an-f-visa)
 
@@ -3929,7 +3927,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Why St. Louis?](#why-st-louis)
 
-## <a name="teachingassistant"></a>teachingassistant
+## <a name="teaching_assistant"></a>teaching_assistant
 
 [How are TAs chosen?  When does the fantasy draft occur?](#how-are-tas-chosen--when-does-the-fantasy-draft-occur)
 
@@ -3939,7 +3937,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Should I consider becoming a TA?](#should-i-consider-becoming-a-ta)
 
-## <a name="transfercourses"></a>transfercourses
+## <a name="transfer_courses"></a>transfer_courses
 
 [Can I take courses at other universities and have them count here?](#can-i-take-courses-at-other-universities-and-have-them-count-here)
 
@@ -4155,7 +4153,17 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [With what frequency are courses offered?](#with-what-frequency-are-courses-offered)
 
-## <a name="workingwithfaculty"></a>workingwithfaculty
+## <a name="work_study"></a>work_study
+
+[How are TAs chosen?  When does the fantasy draft occur?](#how-are-tas-chosen--when-does-the-fantasy-draft-occur)
+
+[How do I find out about research opportunities in the department?](#how-do-i-find-out-about-research-opportunities-in-the-department)
+
+[How to I apply for REU programs?](#how-to-i-apply-for-reu-programs)
+
+[Should I consider becoming a TA?](#should-i-consider-becoming-a-ta)
+
+## <a name="working_with_faculty"></a>working_with_faculty
 
 [How are TAs chosen?  When does the fantasy draft occur?](#how-are-tas-chosen--when-does-the-fantasy-draft-occur)
 
@@ -4167,35 +4175,25 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Should I consider becoming a TA?](#should-i-consider-becoming-a-ta)
 
-## <a name="workstudy"></a>workstudy
-
-[How are TAs chosen?  When does the fantasy draft occur?](#how-are-tas-chosen--when-does-the-fantasy-draft-occur)
-
-[How do I find out about research opportunities in the department?](#how-do-i-find-out-about-research-opportunities-in-the-department)
-
-[How to I apply for REU programs?](#how-to-i-apply-for-reu-programs)
-
-[Should I consider becoming a TA?](#should-i-consider-becoming-a-ta)
-
 # <a name="index"></a>Index
 
 
 
 [academia](#academia)
 
-[academicintegrity](#academicintegrity)
+[academic_integrity](#academic_integrity)
 
 [acm](#acm)
 
-[apcredit](#apcredit)
+[ap_credit](#ap_credit)
 
 [artsci](#artsci)
 
 [computer](#computer)
 
-[computerengineering](#computerengineering)
+[computer_engineering](#computer_engineering)
 
-[computerscience](#computerscience)
+[computer_science](#computer_science)
 
 [courses](#courses)
 
@@ -4207,17 +4205,17 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [degree](#degree)
 
-[dualdegree](#dualdegree)
+[dual_degree](#dual_degree)
 
-[earnmoney](#earnmoney)
+[earn_money](#earn_money)
 
-[gethelp](#gethelp)
+[get_help](#get_help)
 
-[getinvolved](#getinvolved)
+[get_involved](#get_involved)
 
 [graduate](#graduate)
 
-[independentstudy](#independentstudy)
+[independent_study](#independent_study)
 
 [jobs](#jobs)
 
@@ -4229,11 +4227,11 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [misc](#misc)
 
-[needsreview](#needsreview)
+[needs_review](#needs_review)
 
 [olin](#olin)
 
-[passfail](#passfail)
+[pass_fail](#pass_fail)
 
 [plagiarism](#plagiarism)
 
@@ -4241,7 +4239,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [programming](#programming)
 
-[recommendationletters](#recommendationletters)
+[recommendation_letters](#recommendation_letters)
 
 [requirements](#requirements)
 
@@ -4251,17 +4249,17 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [reu](#reu)
 
-[secondmajor](#secondmajor)
+[second_major](#second_major)
 
-[studentlife](#studentlife)
+[student_life](#student_life)
 
-[teachingassistant](#teachingassistant)
+[teaching_assistant](#teaching_assistant)
 
-[transfercourses](#transfercourses)
+[transfer_courses](#transfer_courses)
 
 [undergraduate](#undergraduate)
 
-[workingwithfaculty](#workingwithfaculty)
+[work_study](#work_study)
 
-[workstudy](#workstudy)
+[working_with_faculty](#working_with_faculty)
 
