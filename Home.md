@@ -226,43 +226,14 @@ In addition, 247 assumes prior experience with Calculus concepts:
 
 ---
 ## <a name="how-can-i-contribute-to-this-faq">How can I contribute to this FAQ?</a>
- You can use this link:
-[click here](https://docs.google.com/forms/d/e/1FAIpQLScKwfD-ddZNjq312_oQ0hgpu4JD6Kx4-xQxKI5_8KIux75mWQ/viewform?usp=sf_link)
- For more detailed information on this FAQ is generated, read on…
- This FAQ is built by a script that accepts files in the following format:
-
-```
-
- keyword1 keyword2 ...  Question Answer
-
-```
-
-* All of the keywords no matter how many, must appear on the first line. If you want a space between the keyword phrase, use an underscore as in:
-
-```
- second_major
-
-```
-* Similarly, the question must appear entirely on the second line. If you want it to have a line break, use the HTML gesture `<br>` to cause the break.
-* The rest of the file is considered the response or answer to the frequently asked question.
-
-
- You can use HTML markups anywhere you like. Also, the glossary keywords are marked up automatically by the script, for words such as school.
- So how can you contribute? In any one of the following ways, and in each case send your email to the [associate chair](mailto:cytron@wustl.edu):
-* Suggest questions, responses, or edits informally.
- * Prepare a file using the format described above, and send that file.
- * If you want to contribute substantially, the files for this FAQ are maintained in a [bitbucket](https://bitbucket.org/product) repo and you can ask to be invited as a collaborator. By cloning, modifying, committing and pushing your change, they can be posted to the web site.
+Post your question to the "[New Questions](https://github.com/wustlcse/FAQ/discussions/categories/new-questions)" forum.  If your question has broad significance, it will be moved to the "FAQ". 
 
 
 
 
 
 
-
-
-
-
-<sub>[#get_involved](#get_involved) [#misc](#misc) [#needs_review](#needs_review) [#student_life](#student_life)</sub>
+<sub>[#get_involved](#get_involved) [#misc](#misc) [#student_life](#student_life)</sub>
 
 ---
 ## <a name="how-can-i-find-out-what-i-still-need-to-do-to-meet-my-degree-requirements-and-graduate">How can I find out what I still need to do to meet my degree requirements and graduate?</a>
@@ -512,11 +483,11 @@ WebSTAC. Look for the `Change WU School` link. I'm told it's there but because I
 ---
 ## <a name="how-do-i-earn-a-minor-in-bioinformatics">How do I earn a minor in bioinformatics?</a>
 
- This minor is typically of interest for our students who want to study medicine or biology, as it combines studies in both departments. The requirements can be found [here](https://cse.wustl.edu/undergraduate/programs/Pages/minors.aspx#minorbio), and all bioinformatics minors are advised by [Prof. Jeremy Buhler](mailto:jbuhler@wustl.edu).
+ This minor is typically of interest for our students who want to study medicine or biology, as it combines studies in both departments. The requirements can be found [here](https://cse.wustl.edu/undergraduate/programs/Pages/minors.aspx#minorbio).  Most Bioinformatics minors are advised by either [Prof. Jeremy Buhler](mailto:jbuhler@wustl.edu) or [Prof. Michael Brent](mailto:brent@wustl.edu).
 
 
 
-<sub>[#academia](#academia) [#computer_science](#computer_science) [#minor](#minor) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#computer_science](#computer_science) [#minor](#minor) [#misc](#misc) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-do-i-earn-a-minor-in-computer-engineering">How do I earn a minor in computer engineering?</a>
@@ -1627,16 +1598,21 @@ credit
 ## <a name="what-are-residency-requirements">What are residency requirements?</a>
 
 
->  Note that study abroad units count as if resident: see elsewhere in this FAQ for information about study abroad.
-> 
 
- To earn a degree from a particular university, school, or department, each will insist that you spend a certain amount of time taking its courses.
-* Students earning a degree from Washington University must have at least 60 units of credit earned at our university.
- * Studenst in SEAS must have at least 30 units at the 200 level or above earned from our school.
- * The residency requirements for our department are articulated elsewhere in this FAQ.
+ To earn a degree from a particular university, school, or department, *each* will insist that you spend a certain amount of time taking its courses.  Course descriptions (in WebSTAC) will indicate the number of "Units" each course is worth.  Most regular classroom courses are 3 units. 
+* The University requires at least 60 units from WashU for all students.
+* Students in the School of Engineering requires its students to take at least 30 units of engineering
+coursework at the 200-level or higher.
+  * Students earning multiple primary degrees have increased residency requirements.  Two BS Degrees require 45 units of residency in Engineering.
+  * BS/MS students must complete 84 units at WashU.
+* The CSE department's policies can be found [here](https://engineering.wustl.edu/offices-services/student-services/undergraduate-student-services/policies/residency-requirement-for-CSE-credentials.html).  They vary from one degree to another, but in general more than half your work for any CSE degree needs to come from the CSE department. 
+* Most courses from [University College](https://ucollege.wustl.edu/) do not count towards any residency requirements.
+* Study abroad units count as if resident: see elsewhere in this FAQ for information about study abroad. 
+
+Most schools provide a system to "Audit" your degree.  Most schools use [WUAchieve](https://registrar.wustl.edu/wuachieve/) (Olin may be different).  You can run an "Audit" to make sure you are on track for your degree.  It includes checks for most types of residency.  Note that audits are *not* infallible.  Be sure to check degree requirements in the [Bulletin](https://bulletin.wustl.edu/) and confer with your advisors.  
 
 
-<sub>[#academia](#academia) [#graduate](#graduate) [#needs_review](#needs_review) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
+<sub>[#academia](#academia) [#graduate](#graduate) [#residency](#residency) [#transfer_courses](#transfer_courses) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-are-the-core-courses-for-computer-science">What are the core courses for computer science?</a>
@@ -1781,9 +1757,9 @@ credit
 ---
 ## <a name="what-does-a-provost-do">What does a provost do?</a>
  The provost is the chief academic officer at a university. The schools of our institution are organized to be relatively independent. The provost looks for opportunities for advancement of teaching, scholarship, and learning across our schools. The web page for
-[our provost Beverly Wendland](https://provost.wustl.edu/) shows the nature and breadth of activities associated with our provost's office.
+[our provost](https://provost.wustl.edu/) shows the nature and breadth of activities associated with our provost's office.
 
-<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
+<sub>[#academia](#academia)</sub>
 
 ---
 ## <a name="what-funding-options-are-available-to-support-my-graduate-studies">What funding options are available to support my graduate studies?</a>
@@ -1964,9 +1940,11 @@ Some well-known or large Hackathon events and projects include:
 
 ---
 ## <a name="what-is-recursion">What is recursion?</a>
- See recursion (yes we had to do this).
+See [here](https://github.com/wustlcse/FAQ/discussions/100).
 
-<sub>[#needs_review](#needs_review)</sub>
+(yes we had to do this)
+
+<sub></sub>
 
 ---
 ## <a name="what-is-the-difference-between-cse--and-cse-e">What is the difference between CSE 400 and CSE 400E?</a>
@@ -2065,34 +2043,25 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 ---
 ## <a name="what-is-the-difference-between-my--year-advisor-and-my-departmental-advisor">What is the difference between my 4-year advisor and my departmental advisor?</a>
- Students at Washington University are assigned many advisors, and it is helpful to know where to turn for advice in particular situations. Generally, your advisors can be split into residential advisors and academic advisors. For academic advisors, you are assigned a 4-year advisor in your primary school. You are also assigned a departmental advisor for any major or minor program in which you are enrolled.
- Your 4-year advisor can provide information about the requirements, rules, and procedures of your primary school. They can also often give you good advice about your major or minor programs of study, but they are understandably unable to know the details of all of those for every program of study.
- Thus, you should turn to your departmental advisor to answer questions about courses specific to your major or minor.
- Here are some examples:
-
- Your 4-year advisor
-
-* Can Personal Finance count toward my social sciences distribution requirement?
- * I'd like to study abroad in Lichtenstein. How do I do that?
- * I'm thinking of a second major in math. How can I take courses efficiently that count toward my first and second major? What differences are there between similar courses offered by different departments?
- * I'm thinking of transferring your schools. 
- How do I do that?
- * I have AP credits but I am not sure how they are counting toward my graduation.
- * I am struggling in Calculus (or CSE131, or ...). What kind of help can 
- I get?
- * I would like to take some courses elsewhere and have them count here. Where can I do that and what courses would count?
+Students at Washington University are assigned many advisors, and it is helpful to know where to turn for advice in particular situations. Generally, your advisors can be split into residential advisors and academic advisors. There are two types of *academic advisor*:
+* **Four-year advisors**  If you are an undergraduate student, you will be assigned a four-year advisor in your primary school.  Your 4-year advisor can provide information about the requirements, rules, and procedures of your primary school.  As the name implies, "four year" advisors are usually good at helping you navigate the broad issues you need to complete your studies (that is, they can advise you through all four years).  They can:  help plan to meet requirements for all your degrees; help ensure your on-track and provide guidance if you're struggling; plan for opportunities like study abroad; etc.  Generally four-year advisors **are not** experts on each individual degree nor are they able to provide detailed guidance about careers in a specific field. 
+  * Examples of questions four-year advisors can help you navigate:
+     * Can Personal Finance count toward my social sciences distribution requirement?
+      * I'd like to study abroad in Lichtenstein. How do I do that?
+      * I'm thinking of a second major in math. How can I take courses efficiently that count toward my first and second major? What differences are there between similar courses offered by different departments?
+      * I'm thinking of transferring your schools. How do I do that?
+      * I have AP credits but I am not sure how they are counting toward my graduation.
+      * I am struggling in Calculus (or CSE131, or ...). What kind of help can I get?
+      * I would like to take some courses elsewhere and have them count here. Where can I do that and what courses would count?
  * I have been accused of violating academic integrity policies in a course. What should I do?
-
-
- Your departmental advisor
- Of course, we are hoping this FAQ answers the most frequently asked questions, but following are examples of questions for your departmental advisor
-* What courses should I take if I am interested in Machine Learning?
- * I have heard CSE417T is really hard. What can I do to prepare for that course?
- * I'd like to be involved in research in the department. How do I go about that?
- * How do I best prepare for job interviews, internships, and full-time employment?
- * How do I think through my options after finishing my undergraduate programs: master's programs, doctoral studies, immediate employment?
-
-
+* **Faculty (departmental) advisors** You will be assigned a faculty advisor for each degree program you are in (if you are doing several degrees more than one may be handled by the same faculty advisor).  The faculty advisor provides expertise about particular fields and oversight to help ensure you meet requirements of specific degrees. 
+   * Examples of questions your faculty advisor can help you navigate:
+      * What courses should I take if I am interested in Machine Learning?
+      * I have heard CSE ???? is really hard. What can I do to prepare for that course?
+      * I'm interested in work/research like X.  How can steer my studies/career there?
+      * How do I get involved in research with CSE faculty?
+      * How do I prepare for job interviews, internships, and full-time employment?
+      * Can you provide any insight into my post-graduation options?  (Immediate employment, graduate degrees, etc.)
 
 
 
@@ -2101,7 +2070,9 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 
 
-<sub>[#academia](#academia) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
+
+
+<sub>[#academia](#academia) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="what-kind-of-computer-should-i-have-for-studies-in-computer-science-or-computer-engineering">What kind of computer should I have for studies in computer science or computer engineering?</a>
@@ -2181,18 +2152,17 @@ WebSTAC to switch majors, and they will typically keep the same departmental adv
 
 ---
 ## <a name="what-web-design-courses-can-i-take">What web design courses can I take?</a>
- For many years we offered CSE104 as a web design course that did *not* count for CSE elective credit.
- We have moved away from CSE104 to CSE204A, which is a course that does carry elective credit and teaches at and beyond the material previously covered in CSE104.
- The main difference is that CSE204A requires CSE131 or the ability to write simple programs.
- If you have already taken 104, you probably do not want to take 204A. If you really want to take it, be aware that you are not allowed to turn in the same work twice for any classes, even two instances of the same class. So you will have to complete new assignments for 204A.
+
+Some regularly offered courses that cover facets of web design and development are:
+* [CSE 204A Web Development](https://courses.wustl.edu/CourseInfo.aspx?sch=E&dept=E81&crs=204A)
+* [CSE 330S Rapid Prototype Development and Creative Programming](https://courses.wustl.edu/CourseInfo.aspx?sch=E&dept=E81&crs=330S)  This course is cross listed to allow graduate students to take it with some increased expectations as 503S. 
+
+There are many related courses, many of which can be used for the [Minor in Human-Computer Interaction](https://bulletin.wustl.edu/undergrad/engineering/computerscience/minor-human-computer-interaction/), including [ART 138S Visual Principles for the Screen](https://courses.wustl.edu/CourseInfo.aspx?sch=F&dept=F20&crs=138S) and [ART 332J UX Research Methods for Design](https://courses.wustl.edu/CourseInfo.aspx?sch=F&dept=F10&crs=332J).
 
 
 
 
-
-
-
-<sub>[#academia](#academia) [#courses](#courses) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
+<sub>[#courses](#courses) [#graduate](#graduate) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="when-am-i-allowed-to-collaborate-on-assignments">When am I allowed to collaborate on assignments?</a>
@@ -2364,12 +2334,15 @@ Requirements
 
 ---
 ## <a name="where-do-i-look-to-see-the-various-dates-pertaining-to-our-academic-calendar">Where do I look to see the various dates pertaining to our academic calendar?</a>
- I have found [this calendar](https://artsci.wustl.edu/academic-calendar) to be very reliable. It's published by Arts and Sciences, and you can navigate to any semester.
- The Olin School of Business has their own schedule, but McKelvey follows the ArtSci calendar for all the important dates.
+* The School of Engineering's current Academic Calendar is here: [https://engineering.wustl.edu/academics/academic-calendar.html](https://engineering.wustl.edu/academics/academic-calendar.html).  It includes the School's withdraw/add/drop dates for the current academic year and a few prior years. 
+  * If you are in Arts & Sciences you may also want to consult their calendar:  [https://artsci.wustl.edu/academic-calendar](https://artsci.wustl.edu/academic-calendar). 
+* The CSE department's calendar of events can't be found here: [https://happenings.wustl.edu/department/computer_science_engineering/calendar](https://happenings.wustl.edu/department/computer_science_engineering/calendar).  It includes details of upcoming academic talks, meetings, etc.
+* The University Registrar has an overall calendar for major dates for all schools and links to individual school calendars here: [https://registrar.wustl.edu/academic-calendars/](https://registrar.wustl.edu/academic-calendars/). 
 
 
 
-<sub>[#academia](#academia) [#needs_review](#needs_review)</sub>
+
+<sub>[#academia](#academia) [#pass_fail](#pass_fail)</sub>
 
 ---
 ## <a name="which-is-better-a-mac-or-a-pc">Which is better, a mac or a pc?</a>
@@ -2624,8 +2597,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [What language does CSE247/502N use?  Do I have to have taken CSE131/501N?](#what-language-does-csen-use--do-i-have-to-have-taken-csen)
 
 [What probability/statistics course should I take?](#what-probabilitystatistics-course-should-i-take)
-
-[What web design courses can I take?](#what-web-design-courses-can-i-take)
 
 [When am I allowed to collaborate on assignments?](#when-am-i-allowed-to-collaborate-on-assignments)
 
@@ -3199,8 +3170,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What programming languages do we teach in our curriculum?](#what-programming-languages-do-we-teach-in-our-curriculum)
 
-[What web design courses can I take?](#what-web-design-courses-can-i-take)
-
 [When am I allowed to collaborate on assignments?](#when-am-i-allowed-to-collaborate-on-assignments)
 
 [Which is better, a mac or a pc?](#which-is-better-a-mac-or-a-pc)
@@ -3243,8 +3212,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How are admissions handled?](#how-are-admissions-handled)
 
-[How can I contribute to this FAQ?](#how-can-i-contribute-to-this-faq)
-
 [How can I find out what I still need to do to meet my degree requirements and graduate?](#how-can-i-find-out-what-i-still-need-to-do-to-meet-my-degree-requirements-and-graduate)
 
 [How can I get involved in hackathons?](#how-can-i-get-involved-in-hackathons)
@@ -3264,8 +3231,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [How do I do CS+Math?<br>What upper level electives count?<br>Can I do this as a second major?](#how-do-i-do-csmathbrwhat-upper-level-electives-countbrcan-i-do-this-as-a-second-major)
 
 [How do I earn a minor in Human-Computer Interaction (HCI)?](#how-do-i-earn-a-minor-in-human-computer-interaction-hci)
-
-[How do I earn a minor in bioinformatics?](#how-do-i-earn-a-minor-in-bioinformatics)
 
 [How do I earn a minor in computer engineering?](#how-do-i-earn-a-minor-in-computer-engineering)
 
@@ -3383,8 +3348,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [Should I switch a course to pass/fail grading in the Spring&nbsp;2020 semester?](#should-i-switch-a-course-to-passfail-grading-in-the-springnbsp-semester)
 
-[What are residency requirements?](#what-are-residency-requirements)
-
 [What are the core courses for computer science?](#what-are-the-core-courses-for-computer-science)
 
 [What courses count toward my major or minor from outside the CSE department?<br>What are our department's residency requirements?](#what-courses-count-toward-my-major-or-minor-from-outside-the-cse-departmentbrwhat-are-our-departments-residency-requirements)
@@ -3401,8 +3364,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What does a dean do?](#what-does-a-dean-do)
 
-[What does a provost do?](#what-does-a-provost-do)
-
 [What funding options are available to support my graduate studies?](#what-funding-options-are-available-to-support-my-graduate-studies)
 
 [What is CSE&nbsp;501N?  How is it different from 131?](#what-is-csenbspn--how-is-it-different-from-)
@@ -3415,8 +3376,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What is academic integrity and how does the academic integrity process work?](#what-is-academic-integrity-and-how-does-the-academic-integrity-process-work)
 
-[What is recursion?](#what-is-recursion)
-
 [What is the difference between CSE 400 and CSE 400E?](#what-is-the-difference-between-cse--and-cse-e)
 
 [What is the difference between CSE131 and CSE131R?](#what-is-the-difference-between-cse-and-cser)
@@ -3427,8 +3386,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [What is the difference between computer science (CS) and computer engineering (CoE)?](#what-is-the-difference-between-computer-science-cs-and-computer-engineering-coe)
 
-[What is the difference between my 4-year advisor and my departmental advisor?](#what-is-the-difference-between-my--year-advisor-and-my-departmental-advisor)
-
 [What kind of computer should I have for studies in computer science or computer engineering?](#what-kind-of-computer-should-i-have-for-studies-in-computer-science-or-computer-engineering)
 
 [What language does CSE247/502N use?  Do I have to have taken CSE131/501N?](#what-language-does-csen-use--do-i-have-to-have-taken-csen)
@@ -3436,8 +3393,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [What probability/statistics course should I take?](#what-probabilitystatistics-course-should-i-take)
 
 [What programming languages do we teach in our curriculum?](#what-programming-languages-do-we-teach-in-our-curriculum)
-
-[What web design courses can I take?](#what-web-design-courses-can-i-take)
 
 [When am I allowed to collaborate on assignments?](#when-am-i-allowed-to-collaborate-on-assignments)
 
@@ -3450,8 +3405,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [Where can I learn more about cyber security?](#where-can-i-learn-more-about-cyber-security)
 
 [Where do CSE students study abroad?](#where-do-cse-students-study-abroad)
-
-[Where do I look to see the various dates pertaining to our academic calendar?](#where-do-i-look-to-see-the-various-dates-pertaining-to-our-academic-calendar)
 
 [Why St. Louis?](#why-st-louis)
 
@@ -3474,6 +3427,8 @@ There are only a few CSE courses that require a specific operating systems and t
 [Should I switch a course to pass/fail grading in the Spring&nbsp;2020 semester?](#should-i-switch-a-course-to-passfail-grading-in-the-springnbsp-semester)
 
 [What courses outside the CSE department should I take?](#what-courses-outside-the-cse-department-should-i-take)
+
+[Where do I look to see the various dates pertaining to our academic calendar?](#where-do-i-look-to-see-the-various-dates-pertaining-to-our-academic-calendar)
 
 ## <a name="plagiarism"></a>plagiarism
 
