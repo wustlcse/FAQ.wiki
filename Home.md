@@ -318,11 +318,12 @@ Devpost is specifically for software developers and will frequently list corpora
 
 ---
 ## <a name="how-can-i-get-involved-in-programming-contests">How can I get involved in programming contests?</a>
- Our ACM chapter is one of many throughout the country, and the international ACM sponsors its [ICPC programming contest](https://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest) every year.
- The international contest level is reached by teams competing successfully in local, regional, and state contests.
- Washington University has performed well at these contests, having at this writing won
-[2 international contests](https://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest#Winners). Our success is due to the students' interest in preparing and entering these contests. Our local ACM chapter is responsible for organizing and preparing for these contests. A FAQ entry exists elsewhere for ACM, and you are encouraged to contact them and become involved in the planning and competitions. Also, look for offerings of CSE 232, which is a 1-unit pass/fail course in which you can register to prepare for a contest.
- While the goal of this group is winning contests, students involved in such preparation report a stronger connection with other students, with our department, and with the larger CSE community. The students have fun as they prepare, and while software engineering rarely requires solving so many problems so quickly, the experience and training builds confidence.
+
+There are many ways to get involved in competitive events and non-competitive events, like Hackathons (See [#get_involved](https://github.com/wustlcse/FAQ/discussions/1#get_involved)]) and online competition sites ([Kaggle Competitions](https://www.kaggle.com/competitions), [LeetCode](https://leetcode.com/), etc.)
+
+Participation in [Association of Computing Machinery](http://www.acm.org)'s annual [International Collegiate Programming Contest](https://icpc.global/)(ICPC) is one of the best ways to sharpen your problem solving skills with peers.  Teams from Washington University have done well at these contests, including winning [two international contests](https://en.wikipedia.org/wiki/ACM_International_Collegiate_Programming_Contest#Winners)!  You can learn more by contacting our [Student ACM chapter](https://acm.wustl.edu/).  
+
+You should also consider taking [CSE 247R](https://courses.wustl.edu/CourseInfo.aspx?sch=E&dept=E81&crs=247R), which is a 1-hour pass/fail seminar that will help you explore the types of algorithmic thinking common in both coding competitions and technical interviews. 
 
 
 
@@ -330,7 +331,7 @@ Devpost is specifically for software developers and will frequently list corpora
 
 
 
-<sub>[#acm](#acm) [#get_involved](#get_involved) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
+<sub>[#acm](#acm) [#get_involved](#get_involved) [#graduate](#graduate) [#misc](#misc) [#programming](#programming) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-can-i-get-space-for-students-to-get-help-from-my-tas">How can I get space for students to get help from my TAs?</a>
@@ -809,14 +810,15 @@ Each time you get a message from the list it will include a footer that describe
 <sub>[#academia](#academia) [#artsci](#artsci) [#graduate](#graduate) [#masters](#masters) [#misc](#misc) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
 
 ---
-## <a name="how-does-the-cse-placement-exam-work">How does the CSE131 placement exam work?</a>
- If you are eligible to take the CS A AP exam, and you score a 4 or 5, then you do not have to take CSE131 and you should be able to arrange credit for it when you are on campus through any of your academic advisors.
- We strongly urge students who place out of CSE131 not to take the course. It is a course meant for students with no background. Every year, some students still want to take it, for comfort of familiar material or to experience our version of the material. That's fine, but we would prefer you move on to another course. We also would consider having you serve as a TA for the course. In that way you can learn the material we teach as well as help other students.
+## <a name="how-does-the-cse-placement-exam-work--do-i-need-to-take-cse-">How does the CSE131 placement exam work?  Do I need to take CSE 131?</a>
+The CSE placement exam is used to determine if you should take CSE 131 (Introduction to Computer Science) or if you know enough of the material from the course to have it waived.
+
+Having the course waived does not provide credit for the course, but it will allow you to take any courses that would normally require CSE 131 as a prerequisite without taking CSE 131. It will also satisfy the CSE 131 requirement for degrees that require CSE 131.
+
+See [here](https://cse.wustl.edu/academics/placement-exam.html) to see if you may benefit from taking the exam and for directions to sign up. 
 
 
-
-
-<sub>[#academia](#academia) [#ap_credit](#ap_credit) [#cse](#cse) [#minor](#minor) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
+<sub>[#ap_credit](#ap_credit) [#cse](#cse) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="how-is-csmath-different-from-a-double-second-major">How is CS+Math different from a double (second) major?</a>
@@ -1034,20 +1036,6 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
 <sub>[#academia](#academia) [#graduate](#graduate) [#misc](#misc) [#needs_review](#needs_review) [#programming](#programming) [#undergraduate](#undergraduate)</sub>
 
 ---
-## <a name="i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do">I am struggling and feeling overwhelmed with my work here; what should I do?</a>
- The life of a student at an institution such as Washington University can at times be difficult. Course work, student groups, obligations to family, part-time employment—all of these can conspire to make your plate quite full. Then, too, we know that depression as an illness can and does develop in [colleage-age students](https://www.nimh.nih.gov/health/publications/depression-and-college-students/index.shtml).
- It is important first and foremost to take care of yourself. If you, your instructors, your advisors, or your friends develop concerns about your well-being, you are encouraged to explore the services available for counseling, starting with
-[this page](https://shs.wustl.edu/MentalHealth/Pages/default.aspx).
- If somebody you know is in crisis (including, of course, yourself), then information for quick response can be found
-[here](https://shs.wustl.edu/MentalHealth/Pages/Crisis-Response.aspx). If help is needed immediately, you should call 911.
-
-
-
-
-
-<sub>[#get_help](#get_help) [#graduate](#graduate) [#needs_review](#needs_review) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
-
----
 ## <a name="i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes">I am struggling and need some help.  Is tutoring available for CSE classes?</a>
  Yes. Dean Chris Ramsay keeps a list of available tutors for classes and he can try to match you with somebody who can help. The relevant web page at Engineering Student Services (ESS) is [here](https://engineering.wustl.edu/current-students/student-services/Pages/advising.aspx). If you are primariy a SEAS student you may receive up to 4 hours of tutoring free through ESS. Otherwise, tutors can still be found but you would have to pay.
 
@@ -1169,6 +1157,17 @@ And finally, don't be intimidated if it's your first hackathon. Everyone remembe
  Try the EIT/CEC help desk in Lopata Hall on the fourth floor. If your computer is not working, use a lab computer until yours is fixed so that you don't fall behind in your work.
 
 <sub>[#cse](#cse) [#needs_review](#needs_review) [#undergraduate](#undergraduate)</sub>
+
+---
+## <a name="im-struggling-and-feeling-overwhelmed-what-should-i-do">I'm struggling and feeling overwhelmed. What should I do?</a>
+Student life can be difficult. Course work, student groups, obligations to family, part-time employment—it's easy to be overwhelmed or feel like you're falling short.  It's important to take care of your yourself.   If you, your instructors, your advisors, or your friends develop concerns about your well-being, you are encouraged to explore the services available:
+
+* WashU's Mental Health Services have professional staff members who work with students to resolve personal and interpersonal difficulties. These include conflicts with or worry about friends or family, concerns about eating or drinking patterns, and feelings of anxiety, depression, and thoughts of suicide.  See: https://students.wustl.edu/mental-health-services/.
+* The Division of Student Affairs also offers a telehealth program called [TimelyCare](https://timely.md/schools/index.html?school=wustl&). You are encouraged to visit the Habif Health and Wellness Center during business hours, but this additional service also provides after-hours access to medical care and 24/7 access to mental telehealth care across the United States, with no cost at the time of your visit. Students who pay the Health and Wellness fee are eligible for this service.
+* WashU Cares specializes providing referrals and resources, both on, and off campus for mental health, medical health, financial and academic resources by using supportive case management. WashU Cares also receives reports on students who may need help connecting to resources or whom a campus partner is concerned about. If you are concerned about yourself or someone else, you can file a report here: [https://washucares.wustl.edu/](https://washucares.wustl.edu/).
+
+
+<sub>[#get_help](#get_help) [#graduate](#graduate) [#student_life](#student_life) [#undergraduate](#undergraduate)</sub>
 
 ---
 ## <a name="if-cse-is-waived-do-i-have-to-take-another-course-instead">If CSE131 is waived do I have to take another course instead?</a>
@@ -2550,8 +2549,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How does the BS/MS work?  When do I declare my interest?](#how-does-the-bsms-work--when-do-i-declare-my-interest)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
-
 [How is CS+Math different from a double (second) major?](#how-is-csmath-different-from-a-double-second-major)
 
 [How much attention should I pay to a course's stated prerequisites?](#how-much-attention-should-i-pay-to-a-courses-stated-prerequisites)
@@ -2664,7 +2661,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How can I place out of a course if I think I already know that course's material?  <br>What happens to my program of study if I do place out?](#how-can-i-place-out-of-a-course-if-i-think-i-already-know-that-courses-material--brwhat-happens-to-my-program-of-study-if-i-do-place-out)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
+[How does the CSE131 placement exam work?  Do I need to take CSE 131?](#how-does-the-cse-placement-exam-work--do-i-need-to-take-cse-)
 
 ## <a name="artsci"></a>artsci
 
@@ -2766,7 +2763,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How do I earn participation credit for this course?](#how-do-i-earn-participation-credit-for-this-course)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
+[How does the CSE131 placement exam work?  Do I need to take CSE 131?](#how-does-the-cse-placement-exam-work--do-i-need-to-take-cse-)
 
 [How much time should I expect to spend on CSE131?](#how-much-time-should-i-expect-to-spend-on-cse)
 
@@ -2844,13 +2841,13 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [I am on the wait list for a course. What should I do?](#i-am-on-the-wait-list-for-a-course-what-should-i-do)
 
-[I am struggling and feeling overwhelmed with my work here; what should I do?](#i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do)
-
 [I am struggling and need some help.  Is tutoring available for CSE classes?](#i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes)
 
 [I have accommodation on timed exams and quizzes.  How do I arrange to take these at Cornerstone?](#i-have-accommodation-on-timed-exams-and-quizzes--how-do-i-arrange-to-take-these-at-cornerstone)
 
 [I need a laptop for my CSE work and don't have one that works; what should I do?](#i-need-a-laptop-for-my-cse-work-and-dont-have-one-that-works-what-should-i-do)
+
+[I'm struggling and feeling overwhelmed. What should I do?](#im-struggling-and-feeling-overwhelmed-what-should-i-do)
 
 [Is there any news I should see about registration?](#is-there-any-news-i-should-see-about-registration)
 
@@ -2982,8 +2979,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [I am primarily interested in becoming a software engineer; what courses should I take?](#i-am-primarily-interested-in-becoming-a-software-engineer-what-courses-should-i-take)
 
-[I am struggling and feeling overwhelmed with my work here; what should I do?](#i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do)
-
 [I am struggling and need some help.  Is tutoring available for CSE classes?](#i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes)
 
 [I have accommodation on timed exams and quizzes.  How do I arrange to take these at Cornerstone?](#i-have-accommodation-on-timed-exams-and-quizzes--how-do-i-arrange-to-take-these-at-cornerstone)
@@ -2993,6 +2988,8 @@ There are only a few CSE courses that require a specific operating systems and t
 [I need a laptop for my CSE work and don't have one that works; what should I do?](#i-need-a-laptop-for-my-cse-work-and-dont-have-one-that-works-what-should-i-do)
 
 [I'd like to help out with grading and earn some money.  How do I do that?](#id-like-to-help-out-with-grading-and-earn-some-money--how-do-i-do-that)
+
+[I'm struggling and feeling overwhelmed. What should I do?](#im-struggling-and-feeling-overwhelmed-what-should-i-do)
 
 [If CSE131 is waived do I have to take another course instead?](#if-cse-is-waived-do-i-have-to-take-another-course-instead)
 
@@ -3138,8 +3135,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How do I earn a minor in computer science?](#how-do-i-earn-a-minor-in-computer-science)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
-
 [If CSE131 is waived do I have to take another course instead?](#if-cse-is-waived-do-i-have-to-take-another-course-instead)
 
 [What courses outside the CSE department should I take?](#what-courses-outside-the-cse-department-should-i-take)
@@ -3254,8 +3249,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How can I get involved in hackathons?](#how-can-i-get-involved-in-hackathons)
 
-[How can I get involved in programming contests?](#how-can-i-get-involved-in-programming-contests)
-
 [How can I get space for students to get help from my TAs?](#how-can-i-get-space-for-students-to-get-help-from-my-tas)
 
 [How can I place out of a course if I think I already know that course's material?  <br>What happens to my program of study if I do place out?](#how-can-i-place-out-of-a-course-if-i-think-i-already-know-that-courses-material--brwhat-happens-to-my-program-of-study-if-i-do-place-out)
@@ -3302,8 +3295,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How does the BS/MS work?  When do I declare my interest?](#how-does-the-bsms-work--when-do-i-declare-my-interest)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
-
 [How is CS+Math different from a double (second) major?](#how-is-csmath-different-from-a-double-second-major)
 
 [How is physics counted for our programs?](#how-is-physics-counted-for-our-programs)
@@ -3329,8 +3320,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [I am on the waiting list for CSE131 or for the lab section I need.  Will I be able to take the course?](#i-am-on-the-waiting-list-for-cse-or-for-the-lab-section-i-need--will-i-be-able-to-take-the-course)
 
 [I am primarily interested in becoming a software engineer; what courses should I take?](#i-am-primarily-interested-in-becoming-a-software-engineer-what-courses-should-i-take)
-
-[I am struggling and feeling overwhelmed with my work here; what should I do?](#i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do)
 
 [I am struggling and need some help.  Is tutoring available for CSE classes?](#i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes)
 
@@ -3604,8 +3593,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How can I get involved in hackathons?](#how-can-i-get-involved-in-hackathons)
 
-[How can I get involved in programming contests?](#how-can-i-get-involved-in-programming-contests)
-
 [How do I arrange to study abroad?](#how-do-i-arrange-to-study-abroad)
 
 [How do I become a programmer right now? ](#how-do-i-become-a-programmer-right-now-)
@@ -3624,8 +3611,6 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [I am on the wait list for a course. What should I do?](#i-am-on-the-wait-list-for-a-course-what-should-i-do)
 
-[I am struggling and feeling overwhelmed with my work here; what should I do?](#i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do)
-
 [I am struggling and need some help.  Is tutoring available for CSE classes?](#i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes)
 
 [I have accommodation on timed exams and quizzes.  How do I arrange to take these at Cornerstone?](#i-have-accommodation-on-timed-exams-and-quizzes--how-do-i-arrange-to-take-these-at-cornerstone)
@@ -3633,6 +3618,8 @@ There are only a few CSE courses that require a specific operating systems and t
 [I need a laptop for my CSE work and don't have one that works; what should I do?](#i-need-a-laptop-for-my-cse-work-and-dont-have-one-that-works-what-should-i-do)
 
 [I'd like to help out with grading and earn some money.  How do I do that?](#id-like-to-help-out-with-grading-and-earn-some-money--how-do-i-do-that)
+
+[I'm struggling and feeling overwhelmed. What should I do?](#im-struggling-and-feeling-overwhelmed-what-should-i-do)
 
 [Is there a student group for women in computer science or computer engineering?](#is-there-a-student-group-for-women-in-computer-science-or-computer-engineering)
 
@@ -3764,7 +3751,7 @@ There are only a few CSE courses that require a specific operating systems and t
 
 [How does the BS/MS work?  When do I declare my interest?](#how-does-the-bsms-work--when-do-i-declare-my-interest)
 
-[How does the CSE131 placement exam work?](#how-does-the-cse-placement-exam-work)
+[How does the CSE131 placement exam work?  Do I need to take CSE 131?](#how-does-the-cse-placement-exam-work--do-i-need-to-take-cse-)
 
 [How is CS+Math different from a double (second) major?](#how-is-csmath-different-from-a-double-second-major)
 
@@ -3785,8 +3772,6 @@ There are only a few CSE courses that require a specific operating systems and t
 [I am on the waiting list for CSE131 or for the lab section I need.  Will I be able to take the course?](#i-am-on-the-waiting-list-for-cse-or-for-the-lab-section-i-need--will-i-be-able-to-take-the-course)
 
 [I am primarily interested in becoming a software engineer; what courses should I take?](#i-am-primarily-interested-in-becoming-a-software-engineer-what-courses-should-i-take)
-
-[I am struggling and feeling overwhelmed with my work here; what should I do?](#i-am-struggling-and-feeling-overwhelmed-with-my-work-here-what-should-i-do)
 
 [I am struggling and need some help.  Is tutoring available for CSE classes?](#i-am-struggling-and-need-some-help--is-tutoring-available-for-cse-classes)
 
@@ -3809,6 +3794,8 @@ There are only a few CSE courses that require a specific operating systems and t
 [I'd like to help out with grading and earn some money.  How do I do that?](#id-like-to-help-out-with-grading-and-earn-some-money--how-do-i-do-that)
 
 [I'm having trouble with my computer.  Where can I get help?](#im-having-trouble-with-my-computer--where-can-i-get-help)
+
+[I'm struggling and feeling overwhelmed. What should I do?](#im-struggling-and-feeling-overwhelmed-what-should-i-do)
 
 [If CSE131 is waived do I have to take another course instead?](#if-cse-is-waived-do-i-have-to-take-another-course-instead)
 
